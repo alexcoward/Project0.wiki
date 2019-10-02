@@ -34,6 +34,7 @@ sudo certbot --apache
 ```
 
 2. We add the following domains to the certificate
+
     1.`teamaerialcsun.gq`
     2.`www.teamaerialcsun.gq`
 
