@@ -8,7 +8,7 @@ Apex domain
 > teamaerialcsun.gq.
 
 www subdomain
-> www.teamaerialcsun.gq.  
+> `www.teamaerialcsun.gq`.  
 
 The other two records are name server records and start of authority records.
 
