@@ -35,8 +35,7 @@
 }
 ```
 
-
-
+### Finally users were added to the group and given a Access Key ID and secret key in which they may access the account.
 
 
 
