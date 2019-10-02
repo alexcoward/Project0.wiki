@@ -1,4 +1,4 @@
-## We use EC2 Instance connect to allow team members to access our EC2 instance 
+We use EC2 Instance connect to allow team members to access our EC2 instance 
 
 ## 1. You must first locally install the AWS CLI
 [https://docs.aws.amazon.com/cli/latest/userguide/install-bundle.html](https://docs.aws.amazon.com/cli/latest/userguide/install-bundle.html)
