@@ -1,6 +1,6 @@
 ### We currently only have one publicly hosted zone within Route53
 
-1. `eamaerialcsun.gq.`
+1. `teamaerialcsun.gq.`
 
 ### This zone has 4 record sets of which two are A records (ipv4)
 
