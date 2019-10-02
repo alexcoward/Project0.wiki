@@ -46,7 +46,7 @@ Default region name [None]: us-west-2
 Default output format [None]: json
 ```
 
-And invoking mssh
+&larr; And then by invoking mssh
 ```
 mssh ubuntu@i-001234a4bf70dec41EXAMPLE
 ```
