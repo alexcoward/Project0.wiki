@@ -25,7 +25,7 @@ US-West-2 Oregon
 ```
 <VirtualHost *:80>
   ServerName teamaerialcsun.gq
-  Alias www.teamaerialcsun.gq
+  ServerAlias www.teamaerialcsun.gq
   Redirect permanent / https://www.teamaerialcsun.gq/
 </VirtualHost>
 ```
