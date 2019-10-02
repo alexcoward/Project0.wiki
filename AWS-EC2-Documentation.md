@@ -26,7 +26,7 @@ Ubuntu Server 18.04 LTS (HVM), SSD Volume Type
 ```
 
 ### SSL/TLS 
-1. We use Certbot to generate and install a Lets Encrypt SSL/TLS certificate on our machine
+1. We use Certbot to generate and install a Lets Encrypt SSL/TLS certificate on our machine (Good for 60 days) then auto renews via cronjob
 ```
 sudo certbot --apache
 ```
@@ -34,4 +34,7 @@ sudo certbot --apache
 2. We add the following domains to the certificate
 1. `teamaerialcsun.gq`
 2. `www.teamaerialcsun.gq`
+
+3. Certificate installation verification can next be assured by visiting
+[https://www.ssllabs.com/ssltest/](https://www.ssllabs.com/ssltest/)
 
