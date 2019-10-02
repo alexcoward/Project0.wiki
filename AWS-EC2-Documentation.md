@@ -16,6 +16,8 @@ Ubuntu Server 18.04 LTS (HVM), SSD Volume Type
 
 ### The EC2 instance is assigned an elastic IP
 
+`insert IP here`
+
 ### Traffic destined to port 80 is redirected to port 443 via the following lines in the virtual host file
 ```
 <VirtualHost *:80>
