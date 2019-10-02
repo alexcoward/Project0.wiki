@@ -4,8 +4,7 @@ Any instances in the public subnet can send outbound traffic directly to the Int
 
 The following diagram shows the key components of the configuration for Project 0.
 
-
-
+![Service Diagram](https://github.com/alexcoward/Project0/blob/master/ServiceDiagram.png)
 
 The configuration for Project 0 includes the following:
 
