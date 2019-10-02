@@ -10,10 +10,30 @@
 1. AmazonVPCFullAccess (default) to allow group members to configure the VPC
 2. EC2InstanceConnectSendSSHKey (custom) to allow group members to push their one time ssh public key to the EC2 instance
 
-The EC2InstanceConnectSendSSHKey policy was a custom policy defined as follows
+The EC2InstanceConnectSendSSHKey policy was a custom policy defined in the following JSON
 
-
-***
+```
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Effect": "Allow",
+      "Action": "ec2-instance-connect:SendSSHPublicKey",
+      "Resource": "arn:aws:ec2:us-west-2:862576949950:instance/i-0169753d3555f5b47",
+      "Condition": {
+        "StringEquals": {
+          "ec2:osuser": "ubuntu"
+        }
+      }
+    },
+    {
+      "Effect": "Allow",
+      "Action": "ec2:DescribeInstances",
+      "Resource": "*"
+    }
+  ]
+}
+```
 
 
 
