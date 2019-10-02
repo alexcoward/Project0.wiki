@@ -10,5 +10,5 @@ Apex domain
 www subdomain
 `www.teamaerialcsun.gq.`
 
-The other two records are name server records and start of authority records.
+The other two records are name server records and a start of authority (SOA) record.
 
