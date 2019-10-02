@@ -1,5 +1,5 @@
-Welcome To The Group Aerial Project0 Wiki!
+# Welcome To The Group Aerial Project0 Wiki!
 
-This wiki represents all the documentation we have compiled for our project
+## This wiki represents all the documentation we have compiled for our project
 
-Please use the sidebar on your right to learn more about our project &rarr;
+### Please use the sidebar on your right to learn more about our project &rarr;
