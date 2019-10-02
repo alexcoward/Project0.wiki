@@ -34,7 +34,7 @@
 
 ### Users were added to the group and given an access key ID and secret key in which they may access the account
 
-via the console at:
+Via the console at:
 [https://<account_number>.signin.aws.amazon.com/console](https://<account_number>.signin.aws.amazon.com/console)
 
 Or through the AWS CLI by configuring the aws agent
