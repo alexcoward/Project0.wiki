@@ -25,3 +25,13 @@ Ubuntu Server 18.04 LTS (HVM), SSD Volume Type
 </VirtualHost>
 ```
 
+### SSL/TLS 
+1. We use Certbot to generate and install a Lets Encrypt SSL/TLS certificate on our machine
+```
+sudo certbot --apache
+```
+
+2. We add the following domains to the certificate
+1. `teamaerialcsun.gq`
+2. `www.teamaerialcsun.gq`
+
