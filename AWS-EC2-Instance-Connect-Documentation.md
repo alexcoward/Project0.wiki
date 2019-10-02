@@ -1,1 +1,14 @@
-Coming soon...
+# We use EC2 Instance connect to allow team members to access our EC2 instance 
+
+## You must first locally install the AWS CLI
+[https://docs.aws.amazon.com/cli/latest/userguide/install-bundle.html](https://docs.aws.amazon.com/cli/latest/userguide/install-bundle.html)
+
+## Next you must locally install the EC2 Instance Connect CLI
+[https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-instance-connect-set-up.html](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-instance-connect-set-up.html)
+
+## Finally you can connect using the mssh API
+[https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-instance-connect-methods.html](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-instance-connect-methods.html)
+
+EC2 Instance Connect has the following dependencies:
+1. EC2-Instance Connect installed on the remote server 
+2. Correct IAM permissions for user to push ssh key to server
