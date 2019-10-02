@@ -1,8 +1,5 @@
 ### We rely on AWS Identity and Access Management to allow team members to access our EC2 instance
 
-### Authorized users can sign into the console at:
-[https://<account_number>.signin.aws.amazon.com/console](https://<account_number>.signin.aws.amazon.com/console)
-
 ### The following groups were created:
 1. Project0
 
@@ -35,14 +32,23 @@
 }
 ```
 
-### Finally users were added to the group and given a Access Key ID and secret key in which they may access the account.
+### Users were added to the group and given a Access Key ID and secret key in which they may access the account:
 
+via the console at:
+[https://<account_number>.signin.aws.amazon.com/console](https://<account_number>.signin.aws.amazon.com/console)
+
+Or through the AWS CLI by configuring the aws agent:
 ```
 $ aws configure
 AWS Access Key ID [None]: AKIAIOSFODNN7EXAMPLE
 AWS Secret Access Key [None]: wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY
 Default region name [None]: us-west-2
 Default output format [None]: json
+```
+
+And connecting via mssh:
+```
+mssh ubuntu@i-001234a4bf70dec41EXAMPLE
 ```
 
 
