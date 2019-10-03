@@ -1,10 +1,10 @@
 The configuration for Project 0 includes a virtual private cloud (VPC) with 3 public subnets and 3 private subnets. There are 3 availability zones, with 1 public and 1 private subnet within each to increase availability. Any instances in the public subnet can send outbound traffic directly to the Internet, whereas any instances in the private subnet can't. Instead, the instances in the private subnet can access the Internet by using a network address translation (NAT) gateway that resides in the public subnet. The Internet cannot establish connections to entities within the private subnet.
 
-The following diagram shows the key components of the configuration for Project 0:
+### The following diagram shows the key components of the configuration for Project 0:
 
 ![Service Diagram](https://github.com/alexcoward/Project0/blob/master/ServiceDiagram1.png)
 
-The configuration for Project 0 includes the following:
+### The configuration for Project 0 includes the following:
 
 - A VPC with a size /16 IPv4 CIDR block. This provides 65,534 private IPv4 addresses.
 - Three public subnets with size /19 IPv4 CIDR blocks. This provides 8190 private IPv4 addresses per subnet. A public subnet is a subnet that's associated with a route table that has a route to an Internet gateway.
