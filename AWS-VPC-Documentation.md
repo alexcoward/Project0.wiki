@@ -2,7 +2,7 @@ The configuration for Project 0 includes a virtual private cloud (VPC) with 3 pu
 
 ### The following diagram shows the key components of the configuration for Project 0:
 
-![Service Diagram](https://github.com/alexcoward/Project0/blob/master/ServiceDiagram1.png)
+![Service Diagram](https://github.com/alexcoward/Project0/blob/master/ServiceDiagram2.png)
 
 ### The configuration for Project 0 includes the following:
 
