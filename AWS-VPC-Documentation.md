@@ -1,5 +1,4 @@
 ### The configuration for the Project 0 VPC includes the following:
-
 - A size /16 IPv4 CIDR block. This provides 65,534 private IPv4 addresses.
 - Three public subnets with size /19 IPv4 CIDR blocks. This provides 8190 private IPv4 addresses per subnet.
   - Public subnet 1 172.31.0.0/19
