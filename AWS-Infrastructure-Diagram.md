@@ -1,5 +1,5 @@
 ### The infrastructure for Project 0 includes the following
-1. One virtual private cloud (VPC) located in Region US West Oregon. with 3 public subnets and 3 private subnets.
+1. One virtual private cloud (VPC) located in Region US West Oregon.
 2. Three availability zones.
  - us-west-2a
  - us-west-2b
