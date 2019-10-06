@@ -44,13 +44,12 @@ sudo apt-get install ec2-instance-connect
 
 ### The EC2 instance is NOT assigned an elastic IP
 
-### Traffic destined to port 80 is redirected to port 443 via the following lines in the virtual host file
+### Traffic destined to port 80 is redirected to port 443 via the following lines in the virtual host file. Note: apache2 module rewrite must be enabled.
 ```
-<VirtualHost *:80>
-  ServerName teamaerialcsun.gq
-  ServerAlias www.teamaerialcsun.gq
-  Redirect permanent / https://www.teamaerialcsun.gq/
-</VirtualHost>
+RewriteEngine on
+RewriteCond %{SERVER_NAME} =teamaerialcsun.gq [OR]
+RewriteCond %{SERVER_NAME} =www.teamaerialcsun.gq
+RewriteRule ^ https://%{SERVER_NAME}%{REQUEST_URI} [END,NE,R=permanent]
 ```
 
 ### SSL/TLS 
