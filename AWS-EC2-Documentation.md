@@ -42,9 +42,7 @@ sudo apt-get install ec2-instance-connect
 ### Traffic is in allowed out the following ports
 1. All ports
 
-### The EC2 instance is assigned an elastic IP
-
-`insert IP here`
+### The EC2 instance is NOT assigned an elastic IP
 
 ### Traffic destined to port 80 is redirected to port 443 via the following lines in the virtual host file
 ```
