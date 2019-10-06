@@ -9,6 +9,31 @@ US-West-2 Oregon
 2. certbot [https://certbot.eff.org/lets-encrypt/ubuntubionic-apache](https://certbot.eff.org/lets-encrypt/ubuntubionic-apache)
 3. ec2-instance-connect [https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-instance-connect-set-up.html](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-instance-connect-set-up.html)
 
+### EC2 User Data may be used to facilitate access/ setup of the EC2 instance via EC2 Instance Connect / Ansible
+1. Execute this script in the EC2 User Data field to install Ansible on the new EC2 instance
+```
+#!/bin/bash
+
+sudo apt-get update
+sudo apt-get upgrade -y
+sudo apt-add-repository ppa:ansible/ansible -y
+sudo apt-get update
+sudo apt-get install ansible -y
+``` 
+
+Or if you wish to connect using EC2 Instance Connect
+
+```
+#!/bin/bash
+
+sudo apt-get update
+sudo apt-get upgrade -y
+sudo apt-add-repository ppa:ansible/ansible -y
+sudo apt-get update
+sudo apt-get install ansible -y
+sudo apt-get install ec2-instance-connect
+``` 
+
 ### Traffic is in allowed on the following ports
 1. 80 HTTP
 2. 443 HTTPS
