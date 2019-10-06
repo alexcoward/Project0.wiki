@@ -47,7 +47,7 @@ ansible-playbook project0.yml
 5. You will be prompted to enter the following information after running the Ansible file
 
 ```
-The name of the repo where the secrets are store
+The name of the repo where the secrets are stored
 ```
 ```
 Your GitHub username
@@ -58,6 +58,8 @@ Your GitHub password
 ```
 A one time SIX DIGIT password 
 ```
+
+Note: Authentication will fail if you are not a contributor / owner of the secrets repo.
 
 . Alter the two A records for teamaerialcsun.gq in Route53 to point to the new EC2 public IPV4 address
 
