@@ -46,5 +46,5 @@ ansible-playbook project0.yml
 
 5. Alter the two A records for teamaerialcsun.gq in Route53 to point to the new EC2 public IPV4 address
 
-6. Verify SSL state by visiting (teamaerialcsun.gq)  
+6. Verify SSL state (teamaerialcsun.gq) by visiting  
 [https://www.ssllabs.com/ssltest/](https://www.ssllabs.com/ssltest/)
