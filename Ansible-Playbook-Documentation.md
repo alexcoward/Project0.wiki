@@ -61,7 +61,7 @@ A one time SIX DIGIT password
 
 Note: Authentication will fail if you are not a contributor / owner of the secrets repo.
 
-. Alter the two A records for teamaerialcsun.gq in Route53 to point to the new EC2 public IPV4 address
+6. Alter the two A records for teamaerialcsun.gq in Route53 to point to the new EC2 public IPV4 address
 
-. Verify SSL state (teamaerialcsun.gq) by visiting  
+7. Verify SSL state (teamaerialcsun.gq) by visiting  
 [https://www.ssllabs.com/ssltest/](https://www.ssllabs.com/ssltest/)
