@@ -40,13 +40,11 @@ sudo apt-get install ec2-instance-connect
 3. Clone the Project0 repo
 
 4. Run the Ansible file project0.yml on the server
-'''
+```
 ansible-playbook project0.yml
-'''
+```
 
 5. Alter the two A records for teamaerialcsun.gq in Route53 to point to the new EC2 public IPV4 address
 
-6. Verify SSL state by visiting (teamaerialcsun.gq)
-'''
-https://www.ssllabs.com/ssltest/
-'''
+6. Verify SSL state by visiting (teamaerialcsun.gq)  
+[https://www.ssllabs.com/ssltest/](https://www.ssllabs.com/ssltest/)
