@@ -66,4 +66,37 @@ Note: Authentication will fail if you are not a contributor / owner of the secre
 7. Verify SSL state (teamaerialcsun.gq) by visiting  
 [https://www.ssllabs.com/ssltest/](https://www.ssllabs.com/ssltest/)
 
-### /Experimental/ Running the Ansible file remotely (EC2 Server Environment) to stand up the website 
+### Experimental: Running the Ansible file remotely (EC2 Server Environment) to stand up the website 
+1. You may need to alter the Ansible file as follows (assuming you have added the remote IP in your Ansible hosts file
+```
+remote_user: ubuntu
+```
+
+2. Clone the Project0 repo
+
+3. Run the Ansible file project0.yml locally
+```
+ansible-playbook project0.yml
+```
+
+4. You will be prompted to enter the following information after running the Ansible file
+
+```
+The name of the repo where the secrets are stored
+```
+```
+Your GitHub username
+```
+```
+Your GitHub password
+```
+```
+A one time SIX DIGIT password 
+```
+
+Note: Authentication will fail if you are not a contributor / owner of the secrets repo.
+
+5. Alter the two A records for teamaerialcsun.gq in Route53 to point to the new EC2 public IPV4 address
+
+6. Verify SSL state (teamaerialcsun.gq) by visiting  
+[https://www.ssllabs.com/ssltest/](https://www.ssllabs.com/ssltest/)
