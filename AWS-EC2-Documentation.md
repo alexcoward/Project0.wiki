@@ -53,9 +53,14 @@ RewriteRule ^ https://%{SERVER_NAME}%{REQUEST_URI} [END,NE,R=permanent]
 ```
 
 ### SSL/TLS 
-1. We use Certbot to generate and install a Lets Encrypt SSL/TLS certificate on our machine (Good for 60 days) then auto renews via cronjob
+1. We use Certbot to generate and install a Lets Encrypt SSL/TLS certificate on our machine (Good for 60 days) then auto renews via cronjob. [https://certbot.eff.org/lets-encrypt/ubuntubionic-apache](https://certbot.eff.org/lets-encrypt/ubuntubionic-apache)
 ```
 sudo certbot --apache
+```
+
+or manually generate new cert
+```
+sudo certbot certonly --apache
 ```
 
 2. We add the following domains to the certificate  
