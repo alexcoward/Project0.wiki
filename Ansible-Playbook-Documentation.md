@@ -44,7 +44,22 @@ sudo apt-get install ec2-instance-connect
 ansible-playbook project0.yml
 ```
 
-5. Alter the two A records for teamaerialcsun.gq in Route53 to point to the new EC2 public IPV4 address
+5. You will be prompted to enter the following information after running the Ansible file
 
-6. Verify SSL state (teamaerialcsun.gq) by visiting  
+```
+The name of the repo where the secrets are store
+```
+```
+Your GitHub username
+```
+```
+Your GitHub password
+```
+```
+A one time SIX DIGIT password 
+```
+
+. Alter the two A records for teamaerialcsun.gq in Route53 to point to the new EC2 public IPV4 address
+
+. Verify SSL state (teamaerialcsun.gq) by visiting  
 [https://www.ssllabs.com/ssltest/](https://www.ssllabs.com/ssltest/)
