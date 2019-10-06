@@ -65,3 +65,5 @@ Note: Authentication will fail if you are not a contributor / owner of the secre
 
 7. Verify SSL state (teamaerialcsun.gq) by visiting  
 [https://www.ssllabs.com/ssltest/](https://www.ssllabs.com/ssltest/)
+
+### /Experimental/ Running the Ansible file remotely (EC2 Server Environment) to stand up the website 
