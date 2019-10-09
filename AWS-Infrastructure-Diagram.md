@@ -1,4 +1,4 @@
-### The infrastructure for Project 0 includes the following
+### The infrastructure for Project0 includes the following
 1. One virtual private cloud (VPC) located in Region US West Oregon.
 2. Three availability zones.
    - us-west-2a
@@ -19,6 +19,6 @@
 7. One internet gateway. It provides a target in the VPC route tables for internet-routable traffic and performs network address translation (NAT) for instances that have been assigned public IPv4 addresses. 
 8. AWS Route 53 which connects user requests to infrastructure running in AWS.
 
-### The following diagram shows the components of the infrastructure for Project 0:
+### The following diagram shows the components of the infrastructure for Project0:
 
 ![Service Diagram](https://github.com/alexcoward/Project0/blob/master/Documentation/ServiceDiagram4MostRecent.png)
