@@ -15,4 +15,5 @@
 8. A set of DHCP options. 
   - domain-name-servers=AmazonProvidedDNS for instances that need to communicate over the VPC's Internet gateway. 
   - domain-name=us-west-2.compute.internal for communication between instances in the same network. 
+9. A security group called Project0 that allows http, https, and ssh inbound traffic and any outbound traffic.
 
