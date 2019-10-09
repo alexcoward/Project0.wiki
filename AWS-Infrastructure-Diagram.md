@@ -21,6 +21,4 @@
 
 ### The following diagram shows the components of the infrastructure for Project 0:
 
-![Service Diagram](https://github.com/alexcoward/Project0/blob/master/ServiceDiagram2.png)
-
-![Service Diagram](https://github.com/alexcoward/Project0/blob/master/ServiceDiagram3.png)
+![Service Diagram](https://github.com/alexcoward/Project0/blob/master/Documentation/ServiceDiagram4MostRecent.png)
